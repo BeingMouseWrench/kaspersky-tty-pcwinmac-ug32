@@ -1,4 +1,4 @@
-# 
+# Nativo Kaspersky Total Security preajustes para Mac OS | Nuevo Kaspersky Total Security preajustes para PC Windows. Con escaneos programados y servidores de alta velocidad — optimizado para el máximo rendimiento en cada plataforma.
 
 
 
